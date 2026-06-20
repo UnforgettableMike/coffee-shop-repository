@@ -28,3 +28,4 @@
 ### Step 4
 
 - Top with whipped cream
+- Testing checkout of "feature" branch in git
