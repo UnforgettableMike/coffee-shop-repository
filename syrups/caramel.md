@@ -26,11 +26,3 @@
 ### Step 4
 
 - Remove from heat. Very carefully add hot water. The mixture may spurt when adding water, so stand back.
-
-### Step 5
-
-- Once the bubbling slows, add vanilla and stir slowly to combine.
-
-### Step 6
-
-- Let cool completely before using. Store syrup in an airtight container for up to two weeks.
